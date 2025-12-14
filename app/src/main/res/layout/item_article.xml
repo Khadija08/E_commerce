@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardCornerRadius="16dp"
+    card_view:cardUseCompatPadding="true"
+    card_view:cardElevation="4dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageArticle"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/tshirt"
+            android:background="@android:color/transparent" />
+
+        <TextView
+            android:id="@+id/textTitre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nom du produit"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#5B4636"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/textEtat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="État"
+            android:textColor="#7A6A5A"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/textPrix"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0.00 €"
+            android:textStyle="bold"
+            android:textColor="#5B4636"
+            android:layout_marginTop="4dp" />
+
+        <!-- Bouton ajouter au panier -->
+        <Button
+            android:id="@+id/btn_add_to_cart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ajouter au panier"
+            android:layout_marginTop="8dp" />
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="end">
+
+            <ImageButton
+                android:id="@+id/btn_edit_article"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/ic_edit"
+                android:contentDescription="Modifier" />
+
+            <ImageButton
+                android:id="@+id/btn_delete_article"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/ic_delete"
+                android:contentDescription="Supprimer"
+                android:layout_marginStart="4dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
+
+
